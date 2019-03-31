@@ -1,5 +1,7 @@
+List of messages a client can send to the server.  
+  
 Format:
-
+  
 ACTION_NAME (param1,param2,param3):  
 param1 (subParam1, subparam2...)  
 param2...  
