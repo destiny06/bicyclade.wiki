@@ -11,6 +11,6 @@ List of possible actions:
 * CLOSE_SOCKET (none)  
 * JOIN_GAME (Player)  
 Player (name)  
-* PUT_OFFERING_MARKER (Player, Offering)
+* PUT_OFFERING_MARKER (Player, Offering)  
 Player (colour)  
 Offering (god, price)
