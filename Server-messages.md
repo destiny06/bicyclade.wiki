@@ -3,7 +3,7 @@
 * JOIN_GAME (Player)  
 Player (name, colour)  
 * START_GAME (PlayerList)  
-PlayerList (:name, colour)
+PlayerList (:name, colour)  
 _The order of the list defines the order to play the first offering phase_  
 * UPDATE_COINS (Player)
 Player (name, colour, coins)
