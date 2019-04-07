@@ -10,4 +10,5 @@ Player (name, colour, coins)
 
 ### List of messages defined int "Client messages" a Server can send with identical parameters:
 
-PUT_OFFERING_MARKER
+PUT_OFFERING_MARKER  
+SET_NAME
