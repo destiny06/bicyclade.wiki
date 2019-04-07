@@ -2,6 +2,7 @@
 
 * OPEN_SOCKET (none)  
 * CLOSE_SOCKET (none)  
+* SET_NAME (name)
 * JOIN_GAME (Player)  
 Player (name)  
 * PUT_OFFERING_MARKER (Player, Offering)  
