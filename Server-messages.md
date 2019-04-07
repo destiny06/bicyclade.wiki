@@ -1,7 +1,5 @@
 ### List of possible messages a server can send to the clients.  
 
-* JOIN_GAME (Player)  
-Player (name, colour)  
 * START_GAME (PlayerList)  
 PlayerList (name, colour)  
 _The order of the list defines the order to play the first offering phase_  
@@ -13,3 +11,4 @@ Player (name, colour, coins)
 PUT_OFFERING_MARKER  
 SET_NAME  
 CHAT
+JOIN_GAME
